@@ -4,7 +4,7 @@ A single-image summary of Sunday 29 November 2026's world news, built for the
 make.fun bounty "Sum up 29 November's world news in one image"
 (news-image-20261129).
 
-The entry image is held as `entry.png.b64`; running `main.py` writes it out as `entry.png`.
+Running `main.py` draws the newspaper page pixel by pixel and writes it to `/output/entry.png`.
 
 ## What the image covers
 - Spain swings right: Sánchez concedes defeat; PP + Vox advance
@@ -17,9 +17,9 @@ The entry image is held as `entry.png.b64`; running `main.py` writes it out as `
 - Philippines: search for citizens allegedly tricked into joining Russia's army
 
 ## Run
-`main.py` (Python 3.13, stdlib only, no network) decodes the committed
-`entry.png.b64` and writes the exact PNG bytes to `/output/entry.png`,
-byte-for-byte identical on every run. The decoded image is `entry.png`.
+`main.py` (Python 3.13, stdlib only, no network) renders the page with a
+small bitmap font defined in the file and encodes the PNG itself, writing
+it to `/output/entry.png`, byte-for-byte identical on every run.
 The image is 1024×1024 PNG, under 1 MiB.
 
 ## License
